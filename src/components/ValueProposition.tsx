@@ -136,9 +136,6 @@ const ValueProposition: React.FC = () => {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <span className="text-primary text-lg font-semibold tracking-wider uppercase block mb-4">
-            Value Proposition
-          </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-cxsy-charcoal leading-tight mb-6">
             Why Choose CxSy
             <br />
